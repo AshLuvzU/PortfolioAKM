@@ -10,6 +10,7 @@
       <a href="digit-210.html">DIGIT 210</a>
       <a href="digit-400.html">DIGIT 400</a>
       <a href="babytimemapper.html">BabyTimeMapper</a>
+      <a href="techissue.html">TechIssueResourceGuide</a>
     </nav>
   </div>
 `;var t=document.getElementById(`star-background`);function n(){t.setAttribute(`viewBox`,`0 0 ${window.innerWidth} ${window.innerHeight}`)}n(),window.addEventListener(`resize`,n);var r=100,i=25,a=`http://www.w3.org/2000/svg`;function o(){let e=document.createElementNS(a,`circle`),t=Math.random()*window.innerWidth,n=Math.random()*window.innerHeight;return e.setAttribute(`cx`,t),e.setAttribute(`cy`,n),e.setAttribute(`r`,Math.random()*1.2+.4),e}function s(){let e=document.createElementNS(a,`g`),t=document.createElementNS(a,`path`),n=Math.random()*4+3;t.setAttribute(`d`,`M 0 ${-n}
