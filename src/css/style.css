@@ -21,7 +21,7 @@
 }
 .nav {
     display: block;
-    color: #000;
+    /* color: #000; */
     font-size: 25px;
     text-align: center; 
 }
@@ -59,3 +59,10 @@
         transform: scale(1);
     }
 }
+
+a { 
+    color: rgb(255, 171, 46); 
+}
+ a:hover {
+    color: rgb(255, 162, 238); 
+ }

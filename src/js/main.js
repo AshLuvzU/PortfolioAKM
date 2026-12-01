@@ -11,6 +11,7 @@ container.innerHTML = `
       <a href="digit-210.html">DIGIT 210</a>
       <a href="digit-400.html">DIGIT 400</a>
       <a href="babytimemapper.html">BabyTimeMapper</a>
+      <a href="techissue.html">TechIssueResourceGuide</a>
     </nav>
   </div>
 `;
