@@ -27,7 +27,7 @@
 }
 @font-face {
     font-family: 'Moonveil';
-    src: url(fonts/moonveil-stellarion-font/MoonveilStellarion-m2mW5.ttf);
+    src: url(/fonts/moonveil-stellarion-font/MoonveilStellarion-m2mW5.ttf);
 }
 #star-background {
     position: fixed;
