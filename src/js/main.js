@@ -1,18 +1,21 @@
 const container = document.getElementById("text");
 container.innerHTML = `
-  <div class="heading">
-    <h1>Ashton Maloney's Portfolio!</h1>
-    <p class="p">Hello! My name is Ashton Maloney, I use He/Him and currently, December 2026, I am a senior Digital Media, Arts, and Technology, aka DIGIT, major at Penn State Behrend. </br> Welcome to my portfolio, here you will find the work I have done during the years 2023 through 2027. All of these projects were made in the several DIGIT classes I took during my time at Penn State Behrend.</p>
+  <div class="title">
+    <h1>.‧₊˖ ݁𖥔 ݁˖ . Ashton Maloney's Portfolio .‧₊˖ ݁𖥔 ݁˖ .</h1>
   </div>
   <div class="nav"> 
     <nav>
-      <a href="digit-100.html">DIGIT 100</a>
-      <a href="digit-110.html">DIGIT 110</a>
-      <a href="digit-210.html">DIGIT 210</a>
-      <a href="digit-400.html">DIGIT 400</a>
-      <a href="babytimemapper.html">BabyTimeMapper</a>
-      <a href="techissue.html">TechIssueResourceGuide</a>
+      <a href="https://ashluvzu.github.io/Portfolio-100/">DIGIT 100</a>
+      <a href="https://heheka1.github.io/myImmortal/">My Immortal</a>
+      <a href="https://ashluvzu.github.io/EldenRingLore/">Elden Ring Interactive Map</a>
+      <a href="https://ashluvzu.github.io/PortfolioAKM/">You Are Here!</a>
+      <a href="https://github.com/spaceTimeExperiments/BabyTimeMapper">BabyTimeMapper</a>
+      <a href="https://ashluvzu.github.io/techIssueResourceGuide_webDesignAndAI/">Tech Issue Resource Guide</a>
     </nav>
+  </div>
+  <div class="heading">
+    <p class="p">Hello! My name is Ashton Maloney, I use He/Him and currently, December 2026, I am a senior Digital Media, Arts, and Technology, aka DIGIT, major at Penn State Behrend.</p>
+    <p class="p">Welcome to my portfolio, here you will find the work I have done during the years 2023 through 2027. All of these projects were made in the several DIGIT classes I took during my time at Penn State Behrend.</p>
   </div>
 `;
 
@@ -25,7 +28,7 @@ function resizeSVG() {
 resizeSVG();
 window.addEventListener("resize", resizeSVG);
 
-const starCount = 100;
+const starCount = 1000;
 const fourPointStarCount = 25;
 const svgNS = "http://www.w3.org/2000/svg";
 
