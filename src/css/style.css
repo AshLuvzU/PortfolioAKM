@@ -11,11 +11,12 @@
     display: block;
     color: rgb(224, 254, 255);
     text-align: center;
-    border: ridge; 
+    border: solid; 
     border-color: white; 
     border-radius: 20px;
     Background-color: #86e1ec84;
     margin: 10px;
+    box-shadow: 0 0px 40px 0 rgba(27, 175, 255, 0.574);
 }
 .title {
     display: block; 
@@ -31,6 +32,12 @@
     display: block;
     font-size: 25px;
     text-align: center; 
+    background: #86e1ec84; 
+    border: solid white; 
+    border-radius: 60px; 
+    margin-left: 40px; 
+    margin-right: 40px;
+    box-shadow: 0 0px 40px 0 rgba(27, 175, 255, 0.574);
 }
 @font-face {
     font-family: 'Moonveil';
@@ -68,8 +75,17 @@
 }
 
 a { 
-    color: rgb(89, 197, 255); 
+    color: rgb(224, 254, 255); 
 }
  a:hover {
     color: rgb(255, 162, 238); 
+ }
+
+ .title h1 {
+    background: #86e1ec84; 
+    border: solid white; 
+    border-radius: 60px; 
+    margin-left: 400px; 
+    margin-right: 400px;
+    box-shadow: 0 0px 40px 0 rgba(27, 175, 255, 0.574);
  }
