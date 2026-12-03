@@ -1,0 +1,52 @@
+(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),t.credentials=e.crossOrigin===`use-credentials`?`include`:e.crossOrigin===`anonymous`?`omit`:`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})(),((e,t)=>()=>(t||(e((t={exports:{}}).exports,t,t.exports),e=null),t.exports))((()=>{var e=document.getElementById(`text`),t=document.getElementById(`text2`);e&&(e.innerHTML=`
+  <div class="nav"> 
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Past Projects</a>
+      <a href="">Gallery</a>
+    </nav>
+  </div>
+  <div class="title">
+    <h1>. ݁˖  ݁𖥔˖₊‧. Ashton Maloney's Portfolio .‧₊˖ ݁𖥔 ݁˖ .</h1>
+  </div>
+  <div class="heading">
+    <p class="p">Welcome to my portfolio! <br> You can look at the different tabs to view my projects and a gallery that contains what I have been wporking on during my college years.</p>
+  </div>
+  <h2>. ݁˖  ݁𖥔˖₊‧. About Me .‧₊˖ ݁𖥔 ݁˖ .</h2>
+  <div class="body">
+    <p class="p2">Hello! My name is Ashton Maloney, I use He/Him and currently, December 2026, I am a senior Digital Media, Arts, and Technology, aka DIGIT, major at Penn State Behrend. <br> Here you will find the work I have done during the years 2023 through 2027. All of these projects were made in the several DIGIT classes I took during my time at Penn State Behrend.</p>
+  </div>
+`),t&&(t.innerHTML=`
+  <div class="nav"> 
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Past Projects</a>
+      <a href="">Gallery</a>
+    </nav>
+  </div>
+  <div class="title">
+    <h1>. ݁˖  ݁𖥔˖₊‧. Past Projects .‧₊˖ ݁𖥔 ݁˖ .</h1>
+  </div>
+  <div class="heading">
+    <p class="p">These projects are from my time at Penn State Behrend from 2023 through 2027. <br> Most of these projects are made with either Oxygen XML Editor or VSCodium and correspond with the DIGIT class I was taking at the time.</p>
+  </div>
+  <h2>. ݁˖  ݁𖥔˖₊‧. Web Design .‧₊˖ ݁𖥔 ݁˖ .</h2>
+  <div class="body">
+    <p class="p2"><a class="link" href="https://ashluvzu.github.io/Portfolio-100/">DIGIT 100 Portfolio</a>: A simple portfolio to learn HTML, CSS, and some very simple inline JavaScript.</p>
+  </div>
+  <h2>. ݁˖  ݁𖥔˖₊‧. JavaScript .‧₊˖ ݁𖥔 ݁˖ .</h2>
+  <div class="body">
+    <p class="p2">My JavaScript projects focus on the LeafletJS, 11ty, NodeJS, GlobeletJS, and ThreeJS. 
+        <br> 
+        <br>
+      <a class="link" href="https://github.com/spaceTimeExperiments/BabyTimeMapper">BabyTimeMapper</a>: Uses LeafletJS and NodeJs to visual space and time for different events. This is also an education tool for students learning how to edit XML and for advanced students to play with JavaScript. This project is also being used in DIGIT classes 100, 110, and 400.
+        <br> 
+        <br>
+      <a class="link" href="https://ashluvzu.github.io/techIssueResourceGuide_webDesignAndAI/">Tech Issue Resource Guide</a>: Uses 11ty, NodeJS, and GlobeletJS to compile a guide on web design and AI with the use of a Zotero. GlobeletJS was used as a learning project in conjunction with ThreeJS.
+    </p>
+  </div>
+`);var n=document.getElementById(`star-background`);function r(){n.setAttribute(`viewBox`,`0 0 ${window.innerWidth} ${window.innerHeight}`)}r(),window.addEventListener(`resize`,r);var i=1e3,a=25,o=`http://www.w3.org/2000/svg`;function s(){let e=document.createElementNS(o,`circle`),t=Math.random()*window.innerWidth,n=Math.random()*window.innerHeight;return e.setAttribute(`cx`,t),e.setAttribute(`cy`,n),e.setAttribute(`r`,Math.random()*1.2+.4),e}function c(){let e=document.createElementNS(o,`g`),t=document.createElementNS(o,`path`),n=Math.random()*4+3;t.setAttribute(`d`,`M 0 ${-n}
+         Q 0 0 ${n} 0
+         Q 0 0 0 ${n}
+         Q 0 0 ${-n} 0
+         Q 0 0 0 ${-n} Z`);let r=Math.random()*window.innerWidth,i=Math.random()*window.innerHeight;return e.setAttribute(`transform`,`translate(${r}, ${i})`),e.appendChild(t),e}for(let e=0;e<i;e++){let e=s();e.classList.add(`star`),e.style.setProperty(`--duration`,Math.random()*4+2+`s`),e.style.setProperty(`--delay`,Math.random()*5+`s`),e.style.setProperty(`--brightness`,Math.random()*.7+.3),n.appendChild(e)}for(let e=0;e<a;e++){let e=c(),t=e.querySelector(`path`);t.classList.add(`star`),t.style.setProperty(`--duration`,Math.random()*5+3+`s`),t.style.setProperty(`--delay`,Math.random()*5+`s`),t.style.setProperty(`--brightness`,Math.random()*.8+.2),n.appendChild(e)}}))();
