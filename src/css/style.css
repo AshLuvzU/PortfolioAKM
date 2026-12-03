@@ -3,11 +3,13 @@
     min-height: 100vh;
     margin: 0;
 }
-#text {
+
+#text, #text2 {
     font-family: "Moonveil";
     display: block;
-    letter-spacing: 1px;
+    letter-spacing: 1.5px;
 }
+
 .heading {
     display: block;
     color: rgb(224, 254, 255);
@@ -19,31 +21,38 @@
     margin: 10px;
     box-shadow: 0 0px 40px 0 rgba(27, 175, 255, 0.574);
 }
+
 .title {
     display: block; 
     color: rgb(224, 254, 255);
     text-align: center; 
 }
+
 .p {
     display: block;
     color: rgb(224, 254, 255);
     font-size: 25px;
 }
+
 .nav {
     display: flex;
-    font-size: 25px;
+    font-size: 30px;
     justify-content: center; 
-    background: #34848da9; 
-    border: solid white; 
-    border-radius: 60px; 
-    margin-left: 150px; 
-    margin-right: 150px;
+    background: #4d194e; 
+    border-bottom: solid #39053a; 
     box-shadow: 0 0px 40px 0 rgba(27, 175, 255, 0.574);
 }
+
+#nav {
+    display: flex;
+    gap: 100px !important;
+}
+
 @font-face {
     font-family: 'Moonveil';
     src: url(/fonts/moonveil-stellarion-font/MoonveilStellarion-m2mW5.ttf);
 }
+
 #star-background {
     position: fixed;
     inset: 0;
@@ -76,18 +85,55 @@
 }
 
 a { 
-    color: rgb(224, 254, 255); 
+    color: rgb(248, 199, 255); 
     text-decoration: none;
 }
- a:hover {
-    color: rgb(255, 162, 238); 
- }
+a:hover {
+    color: rgb(183, 143, 247); 
+}
 
- .title h1 {
+h1 {
+    color: rgb(224, 254, 255);
     background: #34848da9; 
     border: solid white; 
     border-radius: 60px; 
     margin-left: 400px; 
     margin-right: 400px;
     box-shadow: 0 0px 40px 0 rgba(27, 175, 255, 0.574);
- }
+    text-align: center;
+}
+
+h2 {
+    color: rgb(255, 224, 250);
+    background: #89348da9; 
+    border: solid white; 
+    border-radius: 60px; 
+    margin-left: 400px; 
+    margin-right: 400px;
+    box-shadow: 0 0px 40px 0 rgba(255, 27, 206, 0.574);
+    text-align: center;
+}
+.p2 {
+    display: block;
+    color: rgb(255, 224, 250);
+    font-size: 25px;
+}
+.body {
+    display: block;
+    color: rgb(255, 224, 250);
+    text-align: center;
+    border: solid; 
+    border-color: white; 
+    border-radius: 20px;
+    background: #89348da9; 
+    margin: 10px;
+    box-shadow: 0 0px 40px 0 rgba(255, 27, 206, 0.574);
+}
+
+.link { 
+    color: rgb(178, 220, 255); 
+    text-decoration: underline;
+}
+.link:hover {
+    color: rgb(118, 111, 255); 
+}

@@ -1,23 +1,60 @@
-const container = document.getElementById("text");
-container.innerHTML = `
-  <div class="title">
-    <h1>.‧₊˖ ݁𖥔 ݁˖ . Ashton Maloney's Portfolio .‧₊˖ ݁𖥔 ݁˖ .</h1>
-  </div>
+const homeContainer = document.getElementById("text");
+const projectContainer = document.getElementById("text2");
+
+if (homeContainer) {
+  homeContainer.innerHTML = `
   <div class="nav"> 
-    <nav>
-      <a href="https://ashluvzu.github.io/Portfolio-100/">DIGIT 100</a>
-      <a href="https://heheka1.github.io/myImmortal/">My Immortal</a>
-      <a href="https://ashluvzu.github.io/EldenRingLore/">Elden Ring Interactive Map</a>
-      <a href="https://ashluvzu.github.io/PortfolioAKM/">You Are Here!</a>
-      <a href="https://github.com/spaceTimeExperiments/BabyTimeMapper">BabyTimeMapper</a>
-      <a href="https://ashluvzu.github.io/techIssueResourceGuide_webDesignAndAI/">Tech Issue Resource Guide</a>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Past Projects</a>
+      <a href="">Gallery</a>
     </nav>
   </div>
+  <div class="title">
+    <h1>. ݁˖  ݁𖥔˖₊‧. Ashton Maloney's Portfolio .‧₊˖ ݁𖥔 ݁˖ .</h1>
+  </div>
   <div class="heading">
-    <p class="p">Hello! My name is Ashton Maloney, I use He/Him and currently, December 2026, I am a senior Digital Media, Arts, and Technology, aka DIGIT, major at Penn State Behrend.</p>
-    <p class="p">Welcome to my portfolio, here you will find the work I have done during the years 2023 through 2027. All of these projects were made in the several DIGIT classes I took during my time at Penn State Behrend.</p>
+    <p class="p">Welcome to my portfolio! <br> You can look at the different tabs to view my projects and a gallery that contains what I have been wporking on during my college years.</p>
+  </div>
+  <h2>. ݁˖  ݁𖥔˖₊‧. About Me .‧₊˖ ݁𖥔 ݁˖ .</h2>
+  <div class="body">
+    <p class="p2">Hello! My name is Ashton Maloney, I use He/Him and currently, December 2026, I am a senior Digital Media, Arts, and Technology, aka DIGIT, major at Penn State Behrend. <br> Here you will find the work I have done during the years 2023 through 2027. All of these projects were made in the several DIGIT classes I took during my time at Penn State Behrend.</p>
   </div>
 `;
+}
+
+if (projectContainer) {
+  projectContainer.innerHTML = `
+  <div class="nav"> 
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Past Projects</a>
+      <a href="">Gallery</a>
+    </nav>
+  </div>
+  <div class="title">
+    <h1>. ݁˖  ݁𖥔˖₊‧. Past Projects .‧₊˖ ݁𖥔 ݁˖ .</h1>
+  </div>
+  <div class="heading">
+    <p class="p">These projects are from my time at Penn State Behrend from 2023 through 2027. <br> Most of these projects are made with either Oxygen XML Editor or VSCodium and correspond with the DIGIT class I was taking at the time.</p>
+  </div>
+  <h2>. ݁˖  ݁𖥔˖₊‧. Web Design .‧₊˖ ݁𖥔 ݁˖ .</h2>
+  <div class="body">
+    <p class="p2"><a class="link" href="https://ashluvzu.github.io/Portfolio-100/">DIGIT 100 Portfolio</a>: A simple portfolio to learn HTML, CSS, and some very simple inline JavaScript.</p>
+  </div>
+  <h2>. ݁˖  ݁𖥔˖₊‧. JavaScript .‧₊˖ ݁𖥔 ݁˖ .</h2>
+  <div class="body">
+    <p class="p2">My JavaScript projects focus on the LeafletJS, 11ty, NodeJS, GlobeletJS, and ThreeJS. 
+        <br> 
+        <br>
+      <a class="link" href="https://github.com/spaceTimeExperiments/BabyTimeMapper">BabyTimeMapper</a>: Uses LeafletJS and NodeJs to visual space and time for different events. This is also an education tool for students learning how to edit XML and for advanced students to play with JavaScript. This project is also being used in DIGIT classes 100, 110, and 400.
+        <br> 
+        <br>
+      <a class="link" href="https://ashluvzu.github.io/techIssueResourceGuide_webDesignAndAI/">Tech Issue Resource Guide</a>: Uses 11ty, NodeJS, and GlobeletJS to compile a guide on web design and AI with the use of a Zotero. GlobeletJS was used as a learning project in conjunction with ThreeJS.
+    </p>
+  </div>
+`;
+}
 
 const svg = document.getElementById("star-background");
 
