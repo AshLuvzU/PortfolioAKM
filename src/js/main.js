@@ -14,11 +14,16 @@ if (homeContainer) {
     <h1>. ݁˖  ݁𖥔˖₊‧. Ashton Maloney's Portfolio .‧₊˖ ݁𖥔 ݁˖ .</h1>
   </div>
   <div class="heading">
-    <p class="p">Welcome to my portfolio! <br> You can look at the different tabs to view my projects and a gallery that contains what I have been wporking on during my college years.</p>
+    <p class="p">Welcome to my portfolio! 
+      <br> 
+    Here you will find the work I have done during the years 2023 through 2026. All of these projects were made in the several DIGIT classes I took during my time at Penn State Behrend.</p>
+    </p>
   </div>
   <h2>. ݁˖  ݁𖥔˖₊‧. About Me .‧₊˖ ݁𖥔 ݁˖ .</h2>
   <div class="body">
-    <p class="p2">Hello! My name is Ashton Maloney, I use He/Him and currently, December 2026, I am a senior Digital Media, Arts, and Technology, aka DIGIT, major at Penn State Behrend. <br> Here you will find the work I have done during the years 2023 through 2027. All of these projects were made in the several DIGIT classes I took during my time at Penn State Behrend.</p>
+    <p class="p2">Hello! My name is Ashton Maloney, I use He/Him and currently, December 2026, I am a senior Digital Media, Arts, and Technology, aka DIGIT, major at Penn State Behrend. 
+    <br>
+    My interests include gaming, photography, and several digital and traditional art forms. I mainly excel at digital character art, but I also do some fibre art such as chrochet.
   </div>
 `;
 }
@@ -53,6 +58,15 @@ if (projectContainer) {
       <a class="link" href="https://ashluvzu.github.io/techIssueResourceGuide_webDesignAndAI/">Tech Issue Resource Guide</a>: Uses 11ty, NodeJS, and GlobeletJS to compile a guide on web design and AI with the use of a Zotero. GlobeletJS was used as a learning project in conjunction with ThreeJS.
     </p>
   </div>
+  <h2>. ݁˖  ݁𖥔˖₊‧. Text Encoding and Text analysis .‧₊˖ ݁𖥔 ݁˖ .</h2>
+  <div class="body">
+    <p class="p2">
+    <a class="link" href="https://heheka1.github.io/myImmortal/">My Immortal</a>: An indepth look at how the infamous fanfiction My Immortal was written and how my group-<a class="link" href="https://github.com/heheka1">Knox</a>, <a class="link" href="https://github.com/ams12447-lang">Aya</a>, and I-looked at how frequent and in what ways the characters were referred to by different names.
+      <br>
+      <br>
+    <a class="link" href="https://ashluvzu.github.io/EldenRingLore/">Elden Ring Interactive Map</a>: An indepth look at the characters of the game Elden Ring and how often adjecties were used during their boss fights and npd dialogue. This uses a JSON file of every line of dialogue for the characters and some JavaScript to put them into popups within a custom LeafLet map. I also used cytoscape to visualize the use of the adjectives in the dialogue.
+    </p>
+  </div
 `;
 }
 
