@@ -1,4 +1,4 @@
-(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),t.credentials=e.crossOrigin===`use-credentials`?`include`:e.crossOrigin===`anonymous`?`omit`:`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})(),((e,t)=>()=>(t||(e((t={exports:{}}).exports,t,t.exports),e=null),t.exports))((()=>{var e=document.getElementById(`text`),t=document.getElementById(`text2`);e&&(e.innerHTML=`
+var e=(e,t)=>()=>(t||(e((t={exports:{}}).exports,t,t.exports),e=null),t.exports);(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),t.credentials=e.crossOrigin===`use-credentials`?`include`:e.crossOrigin===`anonymous`?`omit`:`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})();var t=e((()=>{var e=document.getElementById(`text`),t=document.getElementById(`text2`);e&&(e.innerHTML=`
   <div class="nav"> 
     <nav id="nav">
       <a href="index.html">Home</a>
@@ -36,7 +36,7 @@
   </div>
   <h2>. ݁˖  ݁𖥔˖₊‧. JavaScript .‧₊˖ ݁𖥔 ݁˖ .</h2>
   <div class="body">
-    <p class="p2">My JavaScript projects focus on the LeafletJS, 11ty, NodeJS, GlobeletJS, and ThreeJS. 
+    <p class="p2">My JavaScript projects focus on the LeafletJS, 11ty, NodeJS, GlobeletJS, and ThreeJS libraries. 
         <br> 
         <br>
       <a class="link" href="https://github.com/spaceTimeExperiments/BabyTimeMapper">BabyTimeMapper</a>: Uses LeafletJS and NodeJs to visual space and time for different events. This is also an education tool for students learning how to edit XML and for advanced students to play with JavaScript. This project is also being used in DIGIT classes 100, 110, and 400.
@@ -49,4 +49,4 @@
          Q 0 0 ${n} 0
          Q 0 0 0 ${n}
          Q 0 0 ${-n} 0
-         Q 0 0 0 ${-n} Z`);let r=Math.random()*window.innerWidth,i=Math.random()*window.innerHeight;return e.setAttribute(`transform`,`translate(${r}, ${i})`),e.appendChild(t),e}for(let e=0;e<i;e++){let e=s();e.classList.add(`star`),e.style.setProperty(`--duration`,Math.random()*4+2+`s`),e.style.setProperty(`--delay`,Math.random()*5+`s`),e.style.setProperty(`--brightness`,Math.random()*.7+.3),n.appendChild(e)}for(let e=0;e<a;e++){let e=c(),t=e.querySelector(`path`);t.classList.add(`star`),t.style.setProperty(`--duration`,Math.random()*5+3+`s`),t.style.setProperty(`--delay`,Math.random()*5+`s`),t.style.setProperty(`--brightness`,Math.random()*.8+.2),n.appendChild(e)}}))();
+         Q 0 0 0 ${-n} Z`);let r=Math.random()*window.innerWidth,i=Math.random()*window.innerHeight;return e.setAttribute(`transform`,`translate(${r}, ${i})`),e.appendChild(t),e}for(let e=0;e<i;e++){let e=s();e.classList.add(`star`),e.style.setProperty(`--duration`,Math.random()*4+2+`s`),e.style.setProperty(`--delay`,Math.random()*5+`s`),e.style.setProperty(`--brightness`,Math.random()*.7+.3),n.appendChild(e)}for(let e=0;e<a;e++){let e=c(),t=e.querySelector(`path`);t.classList.add(`star`),t.style.setProperty(`--duration`,Math.random()*5+3+`s`),t.style.setProperty(`--delay`,Math.random()*5+`s`),t.style.setProperty(`--brightness`,Math.random()*.8+.2),n.appendChild(e)}}));export{t};
