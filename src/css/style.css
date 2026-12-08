@@ -162,13 +162,12 @@ h2 {
 
 img {
     overflow: hidden;
-    width: 500px;
-    height: 300px;
     border: solid white;
     border-radius: 20px;
-    margin: 10px;
-    margin-left: 100px;
-    margin-right: 100px;
+}
+
+img:hover {
+    box-shadow: 0 0px 40px 0 rgba(255, 180, 248, 0.604);
 }
 
 .imgGrid {
@@ -177,16 +176,25 @@ img {
     column-gap: 300px;
 }
 
-img:hover {
-    width: 510px;
-    height: 310px;
-    box-shadow: 0 0px 40px 0 rgba(255, 180, 248, 0.604);
-}
-
 figcaption {
     display: flex;
     font-size: 20px;
     justify-content: center;
-    margin-left: 200px;
     width: 300px;
+    margin-top: 10px;
+}
+
+figure {
+    display: flex;
+    flex-direction: column;
+    text-align: center; 
+    width: 600px;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+}
+
+figure:hover {
+    transform: scale(110%, 110%);
 }

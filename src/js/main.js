@@ -134,7 +134,7 @@ resizeSVG();
 window.addEventListener("resize", resizeSVG);
 
 const starCount = 1000;
-const fourPointStarCount = 25;
+const fourPointStarCount = 50;
 const svgNS = "http://www.w3.org/2000/svg";
 
 function createCircle() {
@@ -182,7 +182,7 @@ for (let i = 0; i < starCount; i++) {
 
   star.style.setProperty("--duration", Math.random() * 4 + 2 + "s");
 
-  star.style.setProperty("--delay", Math.random() * 5 + "s");
+  // star.style.setProperty("--delay", Math.random() * 5 + "s");
 
   star.style.setProperty("--brightness", Math.random() * 0.5 + 0.5);
 
@@ -198,7 +198,7 @@ for (let i = 0; i < fourPointStarCount; i++) {
 
   star.style.setProperty("--duration", Math.random() * 5 + 3 + "s");
 
-  star.style.setProperty("--delay", Math.random() * 5 + "s");
+  // star.style.setProperty("--delay", Math.random() * 5 + "s");
 
   star.style.setProperty("--brightness", Math.random() * 0.5 + 0.5);
 
