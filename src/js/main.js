@@ -184,7 +184,7 @@ for (let i = 0; i < starCount; i++) {
 
   star.style.setProperty("--delay", Math.random() * 5 + "s");
 
-  star.style.setProperty("--brightness", Math.random() * 0.7 + 0.3);
+  star.style.setProperty("--brightness", Math.random() * 0.5 + 0.5);
 
   svg.appendChild(star);
 }
@@ -200,7 +200,7 @@ for (let i = 0; i < fourPointStarCount; i++) {
 
   star.style.setProperty("--delay", Math.random() * 5 + "s");
 
-  star.style.setProperty("--brightness", Math.random() * 0.8 + 0.2);
+  star.style.setProperty("--brightness", Math.random() * 0.5 + 0.5);
 
   svg.appendChild(group);
 }
