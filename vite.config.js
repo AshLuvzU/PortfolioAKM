@@ -9,6 +9,7 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, "index.html"),
         projects: resolve(__dirname, "projects.html"),
+        gallery: resolve(__dirname, "gallery.html"),
       },
     },
   },

@@ -1,5 +1,6 @@
 const homeContainer = document.getElementById("text");
 const projectContainer = document.getElementById("text2");
+const galleryContainer = document.getElementById("gallery");
 
 if (homeContainer) {
   homeContainer.innerHTML = `
@@ -7,7 +8,7 @@ if (homeContainer) {
     <nav id="nav">
       <a href="index.html">Home</a>
       <a href="projects.html">Past Projects</a>
-      <a href="">Gallery</a>
+      <a href="gallery.html">Gallery</a>
     </nav>
   </div>
   <div class="title">
@@ -16,7 +17,7 @@ if (homeContainer) {
   <div class="heading">
     <p class="p">Welcome to my portfolio! 
       <br> 
-    Here you will find the work I have done during the years 2023 through 2026. All of these projects were made in the several DIGIT classes I took during my time at Penn State Behrend.</p>
+    Here you will find the work I have done during the years 2023 through 2026. All of these projects were made in the several DIGIT classes I took during my time at Penn State Behrend.
     </p>
   </div>
   <h2>. ݁˖  ݁𖥔˖₊‧. About Me .‧₊˖ ݁𖥔 ݁˖ .</h2>
@@ -34,7 +35,7 @@ if (projectContainer) {
     <nav id="nav">
       <a href="index.html">Home</a>
       <a href="projects.html">Past Projects</a>
-      <a href="">Gallery</a>
+      <a href="gallery.html">Gallery</a>
     </nav>
   </div>
   <div class="title">
@@ -49,7 +50,8 @@ if (projectContainer) {
   </div>
   <h2>. ݁˖  ݁𖥔˖₊‧. JavaScript .‧₊˖ ݁𖥔 ݁˖ .</h2>
   <div class="body">
-    <p class="p2">My JavaScript projects focus on the LeafletJS, 11ty, NodeJS, GlobeletJS, and ThreeJS libraries. 
+    <p class="p2">
+      My JavaScript projects focus on the LeafletJS, 11ty, NodeJS, GlobeletJS, and ThreeJS libraries. 
         <br> 
         <br>
       <a class="link" href="https://github.com/spaceTimeExperiments/BabyTimeMapper">BabyTimeMapper</a>: Uses LeafletJS and NodeJs to visual space and time for different events. This is also an education tool for students learning how to edit XML and for advanced students to play with JavaScript. This project is also being used in DIGIT classes 100, 110, and 400.
@@ -61,13 +63,65 @@ if (projectContainer) {
   <h2>. ݁˖  ݁𖥔˖₊‧. Text Encoding and Text analysis .‧₊˖ ݁𖥔 ݁˖ .</h2>
   <div class="body">
     <p class="p2">
-    <a class="link" href="https://heheka1.github.io/myImmortal/">My Immortal</a>: An indepth look at how the infamous fanfiction My Immortal was written and how my group-<a class="link" href="https://github.com/heheka1">Knox</a>, <a class="link" href="https://github.com/ams12447-lang">Aya</a>, and I-looked at how frequent and in what ways the characters were referred to by different names.
-      <br>
-      <br>
-    <a class="link" href="https://ashluvzu.github.io/EldenRingLore/">Elden Ring Interactive Map</a>: An indepth look at the characters of the game Elden Ring and how often adjecties were used during their boss fights and npd dialogue. This uses a JSON file of every line of dialogue for the characters and some JavaScript to put them into popups within a custom LeafLet map. I also used cytoscape to visualize the use of the adjectives in the dialogue.
+      <a class="link" href="https://heheka1.github.io/myImmortal/">My Immortal</a>: An indepth look at how the infamous fanfiction My Immortal was written and how my group-<a class="link" href="https://github.com/heheka1">Knox</a>, <a class="link" href="https://github.com/ams12447-lang">Aya</a>, and I-looked at how frequent and in what ways the characters were referred to by different names.
+        <br>
+        <br>
+      <a class="link" href="https://ashluvzu.github.io/EldenRingLore/">Elden Ring Interactive Map</a>: An indepth look at the characters of the game Elden Ring and how often adjecties were used during their boss fights and npd dialogue. This uses a JSON file of every line of dialogue for the characters and some JavaScript to put them into popups within a custom LeafLet map. I also used cytoscape to visualize the use of the adjectives in the dialogue.
     </p>
-  </div
+  </div>
+  <div class="foot">
+    <p class="p3">
+      ⋆⭒⋆ Check out my gallery for some images of these projects! ⋆⭒⋆
+    </p>
+  </div>
 `;
+}
+if (galleryContainer) {
+  galleryContainer.innerHTML = `
+  <div class="nav"> 
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Past Projects</a>
+      <a href="gallery.html">Gallery</a>
+    </nav>
+  </div>
+  </div>
+  <div class="title">
+    <h1>. ݁˖  ݁𖥔˖₊‧. Gallery .‧₊˖ ݁𖥔 ݁˖ .</h1>
+  </div>
+  <div class="body">
+    <div class="imgGrid">
+      <figure>
+        <img src="./images/githubProfile.png">
+        <figcaption>My GitHub profile</figcaption>
+      </figure>
+      <figure>
+        <img src="./images/portfolio100.png">
+        <figcaption>My DIGIT 100 portfolio</figcaption>
+      </figure>
+      <figure>
+        <img src="./images/myImmortal.png">
+        <figcaption>My groups My Immortal site</figcaption>
+      </figure>
+      <figure>
+        <img src="./images/eldenRingLore.png">
+        <figcaption>One of the maps in my Elden Ring site</figcaption>
+      </figure>
+      <figure>
+        <img src="./images/BabyTimeMapper.png">
+        <figcaption>The BabyTimeMapper layout and finished map</figcaption>
+      </figure>
+      <figure>
+        <img src="./images/resourceGuide.png">
+        <figcaption>The top of my Tech Issue Resource Guide</figcaption>
+      </figure>
+      <figure>
+        <img src="./images/GlobeletJS.png">
+        <figcaption>The GlobeletJS section on my 11ty site</figcaption>
+      </figure>
+    </div>
+  </div>
+  `;
 }
 
 const svg = document.getElementById("star-background");
